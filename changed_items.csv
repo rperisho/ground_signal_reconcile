@@ -1,0 +1,70 @@
+sku,product_name_old,quantity_old,location_old,last_updated_old,product_name_new,quantity_new,location_new,last_updated_new,quantity_change
+SKU-001,Widget A,150.0,Warehouse A,2024-01-08,Widget A,145.0,Warehouse A,2024-01-15,-5.0
+SKU-002,Widget B,75.0,Warehouse A,2024-01-08, Widget B,70.0,Warehouse A,2024-01-15,-5.0
+SKU-003,Gadget Pro,200.0,Warehouse B,2024-01-08,Gadget Pro,185.0,Warehouse B,2024-01-15,-15.0
+SKU-004,Gadget Lite,50.0,Warehouse A,2024-01-08,Gadget Lite,48.0,Warehouse A,2024-01-15,-2.0
+SKU-009,Mounting Bracket Small,1000.0,Warehouse B,2024-01-08,Mounting Bracket Small,975.0,Warehouse B,2024-01-15,-25.0
+SKU-010,Mounting Bracket Large,750.0,Warehouse B,2024-01-08,Mounting Bracket Large ,720.0,Warehouse B,2024-01-15,-30.0
+SKU-011,LED Panel 12x12,120.0,Warehouse A,2024-01-08,LED Panel 12x12,115.0,Warehouse A,2024-01-15,-5.0
+SKU-012,LED Panel 24x24,90.0,Warehouse A,2024-01-08,LED Panel 24x24,85.0,Warehouse A,2024-01-15,-5.0
+SKU-013,Thermal Paste Tube,2000.0,Warehouse C,2024-01-08,Thermal Paste Tube,1850.0,Warehouse C,2024-01-15,-150.0
+SKU-014,Cooling Fan 80mm,300.0,Warehouse B,2024-01-08,Cooling Fan 80mm,290.0,Warehouse B,2024-01-15,-10.0
+SKU-015,Cooling Fan 120mm,250.0,Warehouse B,2024-01-08,Cooling Fan 120mm,245.0,Warehouse B,2024-01-15,-5.0
+SKU-016,USB Hub 4-Port,180.0,Warehouse A,2024-01-08,USB Hub 4-Port,165.0,Warehouse A,2024-01-15,-15.0
+SKU-017,USB Hub 7-Port,95.0,Warehouse A,2024-01-08,USB Hub 7-Port,88.0,Warehouse A,2024-01-15,-7.0
+SKU-019,Ethernet Cable Cat6,600.0,Warehouse C,2024-01-08,Ethernet Cable Cat6,580.0,Warehouse C,2024-01-15,-20.0
+SKU-020,Ethernet Cable Cat6a,400.0,Warehouse C,2024-01-08,Ethernet Cable Cat6a,390.0,Warehouse C,2024-01-15,-10.0
+SKU-021,HDMI Cable 3ft,450.0,Warehouse A,2024-01-08, HDMI Cable 3ft ,425.0,Warehouse A,2024-01-15,-25.0
+SKU-022,HDMI Cable 6ft,380.0,Warehouse A,2024-01-08,HDMI Cable 6ft,365.0,Warehouse A,2024-01-15,-15.0
+SKU-023,HDMI Cable 10ft,220.0,Warehouse A,2024-01-08,HDMI Cable 10ft,210.0,Warehouse A,2024-01-15,-10.0
+SKU-024,DisplayPort Cable,175.0,Warehouse A,2024-01-08,DisplayPort Cable,170.0,Warehouse A,2024-01-15,-5.0
+SKU-027,Audio Cable 3.5mm,600.0,Warehouse C,2024-01-08,Audio Cable 3.5mm,575.0,Warehouse C,2024-01-15,-25.0
+SKU-028,Audio Cable RCA,400.0,Warehouse C,2024-01-08,Audio Cable RCA,385.0,Warehouse C,2024-01-15,-15.0
+SKU-029,Optical Audio Cable,150.0,Warehouse C,2024-01-08,Optical Audio Cable,145.0,Warehouse C,2024-01-15,-5.0
+SKU-030,Surge Protector 6-Outlet,200.0,Warehouse A,2024-01-08,Surge Protector 6-Outlet,188.0,Warehouse A,2024-01-15,-12.0
+SKU-031,Surge Protector 12-Outlet,120.0,Warehouse A,2024-01-08,Surge Protector 12-Outlet,112.0,Warehouse A,2024-01-15,-8.0
+SKU-032,Extension Cord 10ft,300.0,Warehouse B,2024-01-08,Extension Cord 10ft,285.0,Warehouse B,2024-01-15,-15.0
+SKU-033,Extension Cord 25ft,180.0,Warehouse B,2024-01-08,Extension Cord 25ft,172.0,Warehouse B,2024-01-15,-8.0
+SKU-034,Power Strip,250.0,Warehouse A,2024-01-08,Power Strip,240.0,Warehouse A,2024-01-15,-10.0
+SKU-035,Cable Ties 100pk ,1500.0,Warehouse C,2024-01-08,Cable Ties 100pk,1420.0,Warehouse C,01/15/2024,-80.0
+SKU-036,Cable Ties 500pk,400.0,Warehouse C,2024-01-08,Cable Ties 500pk,385.0,Warehouse C,2024-01-15,-15.0
+SKU-037,Velcro Straps 50pk,800.0,Warehouse C,2024-01-08,Velcro Straps 50pk,765.0,Warehouse C,2024-01-15,-35.0
+SKU-038,Label Maker,25.0,Warehouse A,2024-01-08,Label Maker,22.0,Warehouse A,2024-01-15,-3.0
+SKU-039,Label Tape,200.0,Warehouse A,2024-01-08,Label Tape,185.0,Warehouse A,2024-01-15,-15.0
+SKU-040,Screwdriver Set,150.0,Warehouse B,2024-01-08,Screwdriver Set,142.0,Warehouse B,2024-01-15,-8.0
+SKU-041,Precision Screwdriver Set,100.0,Warehouse B,2024-01-08,Precision Screwdriver Set,95.0,Warehouse B,2024-01-15,-5.0
+SKU-042,Wire Stripper,75.0,Warehouse B,2024-01-08,Wire Stripper,70.0,Warehouse B,2024-01-15,-5.0
+SKU-043,Crimping Tool,60.0,Warehouse B,2024-01-08,Crimping Tool,58.0,Warehouse B,2024-01-15,-2.0
+SKU-044,Multimeter Basic,40.0,Warehouse A,2024-01-08,Multimeter Basic,35.0,Warehouse A,2024-01-15,-5.0
+SKU-045,Multimeter Pro,25.0,Warehouse A,2024-01-08,Multimeter Professional,23.0,Warehouse A,2024-01-15,-2.0
+SKU-045,Multimeter Pro,25.0,Warehouse A,2024-01-08,Multimeter Pro,-5.0,Warehouse B,2024-01-15,-30.0
+SKU-046,Soldering Iron,35.0,Warehouse B,2024-01-08,Soldering Iron,32.0,Warehouse B,2024-01-15,-3.0
+SKU-047,Solder Wire,300.0,Warehouse B,2024-01-08,Solder Wire,280.0,Warehouse B,2024-01-15,-20.0
+SKU-048,Heat Shrink Tubing,500.0,Warehouse C,2024-01-08,Heat Shrink Tubing,475.0,Warehouse C,2024-01-15,-25.0
+SKU-049,Electrical Tape,800.0,Warehouse C,2024-01-08,Electrical Tape,760.0,Warehouse C,2024-01-15,-40.0
+SKU-050,Anti-Static Wrist Strap,200.0,Warehouse A,2024-01-08,Anti-Static Wrist Strap,190.0,Warehouse A,2024-01-15,-10.0
+SKU-051,Anti-Static Mat,50.0,Warehouse A,2024-01-08,Anti-Static Mat,48.0,Warehouse A,2024-01-15,-2.0
+SKU-052, Compressed Air Can,400.0,Warehouse C,2024-01-08,Compressed Air Can,375.0,Warehouse C,2024-01-15,-25.0
+SKU-053,Isopropyl Alcohol 99%,150.0,Warehouse C,2024-01-08,Isopropyl Alcohol 99%,140.0,Warehouse C,2024-01-15,-10.0
+SKU-054,Microfiber Cloth 10pk,300.0,Warehouse C,2024-01-08,Microfiber Cloth 10pk,285.0,Warehouse C,2024-01-15,-15.0
+SKU-055,Screen Cleaner,250.0,Warehouse C,2024-01-08,Screen Cleaner,235.0,Warehouse C,2024-01-15,-15.0
+SKU-056,Keyboard Cleaner Gel,180.0,Warehouse C,2024-01-08,Keyboard Cleaner Gel,168.0,Warehouse C,2024-01-15,-12.0
+SKU-057,Monitor Stand,45.0,Warehouse A,2024-01-08,Monitor Stand,42.0,Warehouse A,2024-01-15,-3.0
+SKU-058,Laptop Stand,60.0,Warehouse A,2024-01-08,Laptop Stand,58.0,Warehouse A,2024-01-15,-2.0
+SKU-059,Tablet Stand,80.0,Warehouse A,2024-01-08,Tablet Stand,75.0,Warehouse A,2024-01-15,-5.0
+SKU-060,Phone Stand,120.0,Warehouse A,2024-01-08,Phone Stand,115.0,Warehouse A,2024-01-15,-5.0
+SKU-061,Desk Organizer,90.0,Warehouse B,2024-01-08,Desk Organizer,85.0,Warehouse B,2024-01-15,-5.0
+SKU-062,Cable Management Box,110.0,Warehouse B,2024-01-08,Cable Management Box,105.0,Warehouse B,2024-01-15,-5.0
+SKU-063,Headphone Hook,200.0,Warehouse B,2024-01-08,Headphone Hook,192.0,Warehouse B,2024-01-15,-8.0
+SKU-064,Webcam Mount,75.0,Warehouse A,2024-01-08,Webcam Mount,72.0,Warehouse A,2024-01-15,-3.0
+SKU-065,Ring Light 10in,40.0,Warehouse A,2024-01-08,Ring Light 10in,38.0,Warehouse A,2024-01-15,-2.0
+SKU-066,Ring Light 18in,25.0,Warehouse A,2024-01-08,Ring Light 18in,22.0,Warehouse A,2024-01-15,-3.0
+SKU-067,Tripod Small,55.0,Warehouse B,2024-01-08,Tripod Small,52.0,Warehouse B,2024-01-15,-3.0
+SKU-068,Tripod Large,35.0,Warehouse B,2024-01-08,Tripod Large,33.0,Warehouse B,2024-01-15,-2.0
+SKU-069,Green Screen,20.0,Warehouse A,2024-01-08,Green Screen,18.0,Warehouse A,2024-01-15,-2.0
+SKU-070,Backdrop Stand,15.0,Warehouse A,2024-01-08,Backdrop Stand,12.0,Warehouse A,2024-01-15,-3.0
+SKU-071,USB Microphone,30.0,Warehouse A,2024-01-08,USB Microphone,28.0,Warehouse A,2024-01-15,-2.0
+SKU-072,XLR Microphone,20.0,Warehouse A,2024-01-08,XLR Microphone,18.0,Warehouse A,2024-01-15,-2.0
+SKU-073,Pop Filter,100.0,Warehouse B,2024-01-08,Pop Filter,95.0,Warehouse B,2024-01-15,-5.0
+SKU-074,Boom Arm,45.0,Warehouse B,2024-01-08,Boom Arm,42.0,Warehouse B,2024-01-15,-3.0
+SKU-075,Shock Mount,40.0,Warehouse B,2024-01-08,Shock Mount,38.0,Warehouse B,2024-01-15,-2.0

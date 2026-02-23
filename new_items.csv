@@ -1,0 +1,9 @@
+sku,product_name_old,quantity_old,location_old,last_updated_old,product_name_new,quantity_new,location_new,last_updated_new,quantity_change
+SKU-076,,,,,Stream Deck Mini,15.0,Warehouse A,2024-01-15,
+SKU-077,,,,,Stream Deck XL,8.0,Warehouse A,2024-01-15,
+SKU-078,,,,,Capture Card,12.0,Warehouse A,2024-01-15,
+SKU-079,,,,,USB-C Hub,45.0,Warehouse A,2024-01-15,
+SKU-080,,,,,Thunderbolt Cable,30.0,Warehouse A,2024-01-15,
+SKU005,,,,,Connector Cable 6ft,480.0,Warehouse C,2024-01-15,
+SKU018,,,,,Ethernet Cable Cat5,750.0,Warehouse C,2024-01-15,
+sku-008,,,,,Power Supply Unit Pro,42.0,Warehouse A,2024-01-15,

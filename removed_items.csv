@@ -1,0 +1,6 @@
+sku,product_name_old,quantity_old,location_old,last_updated_old,product_name_new,quantity_new,location_new,last_updated_new,quantity_change
+SKU-005,Connector Cable 6ft,500.0,Warehouse C,2024-01-08,,,,,
+SKU-008,Power Supply Unit Pro,45.0,Warehouse A,2024-01-08,,,,,
+SKU-018,Ethernet Cable Cat5,800.0,Warehouse C,2024-01-08,,,,,
+SKU-025,VGA Cable,50.0,Warehouse B,2024-01-08,,,,,
+SKU-026,DVI Cable,35.0,Warehouse B,2024-01-08,,,,,
